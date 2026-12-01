@@ -1,0 +1,61 @@
+trial,seed,case,strategy,correct_stop,status,delivered,clean,angle_deg,moved,unintended_contacts,max_unintended_mm,seconds
+1,42,x,fixed,0,failed_grasp,0,0,0,,R1 R2,738.156,6.61
+1,42,x,rotate,0,delivered,1,1,90,,,0.118,6.61
+1,42,x,relocate,0,delivered,1,1,90,,,0.118,6.61
+2,43,both,fixed,0,delivered,1,0,0,,R1,180.116,6.61
+2,43,both,rotate,1,stopped,0,0,,,,0.118,1.4
+2,43,both,relocate,0,delivered,1,1,0,R1,,0.118,13.302
+3,44,open,fixed,0,delivered,1,1,0,,,0.118,6.61
+3,44,open,rotate,0,delivered,1,1,0,,,0.118,6.61
+3,44,open,relocate,0,delivered,1,1,0,,,0.118,6.61
+4,45,y,fixed,0,delivered,1,1,0,,,0.118,6.61
+4,45,y,rotate,0,delivered,1,1,0,,,0.118,6.61
+4,45,y,relocate,0,delivered,1,1,0,,,0.118,6.61
+5,46,x,fixed,0,delivered,1,0,0,,R1 R2,279.002,6.61
+5,46,x,rotate,0,delivered,1,1,90,,,0.118,6.61
+5,46,x,relocate,0,delivered,1,1,90,,,0.118,6.61
+6,47,both,fixed,0,delivered,1,0,0,,R1,170.338,6.61
+6,47,both,rotate,1,stopped,0,0,,,,0.118,1.4
+6,47,both,relocate,0,delivered,1,1,0,R1,,0.118,13.328
+7,48,open,fixed,0,delivered,1,1,0,,,0.118,6.61
+7,48,open,rotate,0,delivered,1,1,0,,,0.118,6.61
+7,48,open,relocate,0,delivered,1,1,0,,,0.118,6.61
+8,49,y,fixed,0,delivered,1,1,0,,,0.118,6.61
+8,49,y,rotate,0,delivered,1,1,0,,,0.118,6.61
+8,49,y,relocate,0,delivered,1,1,0,,,0.118,6.61
+9,50,x,fixed,0,delivered,1,0,0,,R1 R2,1154.504,6.61
+9,50,x,rotate,0,delivered,1,1,90,,,0.118,6.61
+9,50,x,relocate,0,delivered,1,1,90,,,0.118,6.61
+10,51,both,fixed,0,delivered,1,0,0,,R1,418.558,6.61
+10,51,both,rotate,1,stopped,0,0,,,,0.118,1.4
+10,51,both,relocate,0,delivered,1,1,0,R1,,0.118,13.22
+11,52,open,fixed,0,delivered,1,1,0,,,0.118,6.61
+11,52,open,rotate,0,delivered,1,1,0,,,0.118,6.61
+11,52,open,relocate,0,delivered,1,1,0,,,0.118,6.61
+12,53,y,fixed,0,delivered,1,1,0,,,0.118,6.61
+12,53,y,rotate,0,delivered,1,1,0,,,0.118,6.61
+12,53,y,relocate,0,delivered,1,1,0,,,0.118,6.61
+13,54,x,fixed,0,delivered,1,0,0,,R1 R2,477.02,6.61
+13,54,x,rotate,0,delivered,1,1,90,,,0.118,6.61
+13,54,x,relocate,0,delivered,1,1,90,,,0.118,6.61
+14,55,both,fixed,0,failed_grasp,0,0,0,,R1,27.993,6.61
+14,55,both,rotate,1,stopped,0,0,,,,0.118,1.4
+14,55,both,relocate,0,delivered,1,1,0,R1,,0.118,13.296
+15,56,open,fixed,0,delivered,1,1,0,,,0.118,6.61
+15,56,open,rotate,0,delivered,1,1,0,,,0.118,6.61
+15,56,open,relocate,0,delivered,1,1,0,,,0.118,6.61
+16,57,y,fixed,0,delivered,1,1,0,,,0.118,6.61
+16,57,y,rotate,0,delivered,1,1,0,,,0.118,6.61
+16,57,y,relocate,0,delivered,1,1,0,,,0.118,6.61
+17,58,x,fixed,0,delivered,1,0,0,,R1 R2,161.462,6.61
+17,58,x,rotate,0,delivered,1,1,90,,,0.118,6.61
+17,58,x,relocate,0,delivered,1,1,90,,,0.118,6.61
+18,59,both,fixed,0,delivered,1,0,0,,R1,130.321,6.61
+18,59,both,rotate,1,stopped,0,0,,,,0.118,1.4
+18,59,both,relocate,0,delivered,1,1,0,R1,,0.118,13.22
+19,60,open,fixed,0,delivered,1,1,0,,,0.118,6.61
+19,60,open,rotate,0,delivered,1,1,0,,,0.118,6.61
+19,60,open,relocate,0,delivered,1,1,0,,,0.118,6.61
+20,61,y,fixed,0,delivered,1,1,0,,,0.118,6.61
+20,61,y,rotate,0,delivered,1,1,0,,,0.118,6.61
+20,61,y,relocate,0,delivered,1,1,0,,,0.118,6.61

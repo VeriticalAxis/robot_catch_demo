@@ -1,0 +1,61 @@
+<mujoco model="Parallel gripper transfer">
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" gravity="0 0 -9.81"/>
+  <visual>
+    <global offwidth="560" offheight="320"/>
+    <headlight ambient=".45 .45 .45" diffuse=".6 .6 .6"/>
+  </visual>
+  <default>
+    <geom condim="3" friction=".6 .005 .0001" solref=".008 1"/>
+    <default class="finish">
+      <geom contype="0" conaffinity="0" mass="0" rgba=".22 .27 .30 1"/>
+    </default>
+  </default>
+  <worldbody>
+    <light pos="0 -.25 .6" dir="0 .3 -1"/>
+    <camera name="station" pos=".06 -.57 .32" xyaxes="1 0 0 0 .40 .9165" fovy="28"/>
+    <geom name="table" type="plane" size=".48 .26 .02" rgba=".24 .30 .34 1"/>
+    <body name="tray" pos=".18 0 0">
+      <geom name="tray_floor" type="box" size=".065 .055 .004" pos="0 0 .004" rgba=".12 .52 .49 1"/>
+      <geom type="box" size=".003 .058 .012" pos="-.068 0 .012" rgba=".20 .63 .60 1"/>
+      <geom type="box" size=".003 .058 .012" pos=".068 0 .012" rgba=".20 .63 .60 1"/>
+      <geom type="box" size=".065 .003 .012" pos="0 -.058 .012" rgba=".20 .63 .60 1"/>
+      <geom type="box" size=".065 .003 .012" pos="0 .058 .012" rgba=".20 .63 .60 1"/>
+    </body>
+    <body name="carriage" gravcomp="1">
+      <joint name="travel" type="slide" axis="1 0 0" damping="2"/>
+      <joint name="height" type="slide" axis="0 0 1" damping="2"/>
+      <geom type="box" size=".065 .020 .012" pos="0 0 .063" mass=".18" rgba=".52 .58 .62 1"/>
+      <geom class="finish" type="box" size=".061 .001 .003" pos="0 -.0205 .064"/>
+      <geom class="finish" type="cylinder" size=".017 .004" pos="0 .004 .079"/>
+      <geom class="finish" type="cylinder" size=".012 .004" pos="0 .004 .087" rgba=".46 .51 .55 1"/>
+      <body name="left_jaw" pos="-.048 0 0" gravcomp="1">
+        <joint name="left_slide" type="slide" axis="1 0 0" range="0 .041" damping="1.6"/>
+        <geom name="left_pad" type="box" size=".005 .021 .025" pos="0 0 .028" mass=".035" rgba=".36 .72 .85 1"/>
+        <geom class="finish" type="box" size=".006 .008 .012" pos="0 -.018 .065"/>
+        <geom class="finish" type="box" size=".0048 .006 .001" pos="0 -.018 .078" rgba=".45 .68 .72 1"/>
+        <geom class="finish" type="box" size=".001 .018 .016" pos="-.005 0 .025"/>
+      </body>
+      <body name="right_jaw" pos=".048 0 0" gravcomp="1">
+        <joint name="right_slide" type="slide" axis="-1 0 0" range="0 .041" damping="1.6"/>
+        <geom name="right_pad" type="box" size=".005 .021 .025" pos="0 0 .028" mass=".035" rgba=".36 .72 .85 1"/>
+        <geom class="finish" type="box" size=".006 .008 .012" pos="0 -.018 .065"/>
+        <geom class="finish" type="box" size=".0048 .006 .001" pos="0 -.018 .078" rgba=".45 .68 .72 1"/>
+        <geom class="finish" type="box" size=".001 .018 .016" pos=".005 0 .025"/>
+      </body>
+    </body>
+    <body name="part" pos="0 0 .02">
+      <freejoint/>
+      <geom name="block" type="box" size=".02 .02 .02" mass=".12" rgba=".99 .48 .16 1"/>
+    </body>
+  </worldbody>
+  <contact>
+    <pair geom1="left_pad" geom2="block" condim="3" friction=".5 .5 .005 .0001 .0001"/>
+    <pair geom1="right_pad" geom2="block" condim="3" friction=".5 .5 .005 .0001 .0001"/>
+  </contact>
+  <actuator>
+    <position name="x_servo" joint="travel" kp="1200" kv="30"/>
+    <position name="z_servo" joint="height" kp="1200" kv="30"/>
+    <motor name="left_motor" joint="left_slide" ctrlrange="-2 12"/>
+    <motor name="right_motor" joint="right_slide" ctrlrange="-2 12"/>
+  </actuator>
+</mujoco>

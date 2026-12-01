@@ -1,0 +1,4 @@
+seed,rule,sim_seconds,picked,passed,missed,tray_exchanges
+7,蓝色方块,160,6,15,0,1
+7,大于40毫米的红球,115,2,12,0,0
+7,全部,100,13,0,0,3
