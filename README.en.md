@@ -4,7 +4,7 @@
 
 Enter `蓝色方块` (“blue cubes”) to have a two-finger gripper pick matching objects from a moving conveyor. A fixed overhead camera tracks the objects. The gripper follows each target as it lowers and closes, then places it on a four-slot tray. The belt keeps moving throughout the pick, and the simulation swaps in an empty tray when all four slots are full.
 
-![Conveyor replay. The overhead view circles matching blue cubes in yellow. The side view shows the gripper following, grasping, and placing a cube.](results/conveyor-sorting.gif)
+![Conveyor replay. The overhead view circles matching blue cubes in yellow. The side view shows the gripper following, grasping, and placing a cube.](results/en/conveyor-sorting.gif)
 
 The belt moves at **13 mm/s**, with about **102 mm** between incoming objects. The lower-right indicator shows the current action. The pick count updates when the camera confirms placement on the tray.
 
@@ -22,19 +22,19 @@ The pass and miss counts cover objects the camera had already started tracking. 
 
 ## From camera image to finger placement
 
-The tabletop demo generates eight balls and cubes in a random layout. Given `抓最小的蓝色方块` (“pick the smallest blue cube”), it estimates color, shape, size, and position from an unlabeled overhead RGB image. The two panels below show the same instant. The yellow circle marks the selected cube, V7. The green boxes show where the fingertips will descend. When neighboring objects block the approach, the gripper can rotate its wrist or move an obstruction and look again. [Synchronized replay of three approaches](results/crowded_relocation.gif)
+The tabletop demo generates eight balls and cubes in a random layout. Given `抓最小的蓝色方块` (“pick the smallest blue cube”), it estimates color, shape, size, and position from an unlabeled overhead RGB image. The two panels below show the same instant. The yellow circle marks the selected cube, V7. The green boxes show where the fingertips will descend. When neighboring objects block the approach, the gripper can rotate its wrist or move an obstruction and look again. [Synchronized replay of three approaches](results/en/crowded_relocation.gif)
 
-![Overhead camera image and grasp plan. The two green finger positions sit on opposite sides of the selected blue cube, V7.](results/vision-pick.png)
+![Overhead camera image and grasp plan. The two green finger positions sit on opposite sides of the selected blue cube, V7.](results/en/vision-pick.png)
 
 The side view shows the moment of contact. The fingertips close around the cube **3 mm** above the table with a **44 mm** gap. After the lift, the fingertips are **118 mm** above the table and the gap is still **44 mm**.
 
-![Three side views of the same grasp show the approach, contact, and lift, with measured fingertip height and spacing.](results/gripper-side.png)
+![Three side views of the same grasp show the approach, contact, and lift, with measured fingertip height and spacing.](results/en/gripper-side.png)
 
 For `抓最滑的球` (“pick the slipperiest ball”), the gripper tests the candidates one at a time. It lightly grips each ball and slides its finger pads upward, then estimates friction from the simulated contact forces before choosing a ball. [Friction-probing replay](results/probe-friction.gif)
 
 ## Benchmark results
 
-![Three simulation benchmarks compare fixed and load-adjusted grip force, three obstacle-handling strategies, and simulator-state versus RGB-based picking.](results/benchmark-summary.png)
+![Three simulation benchmarks compare fixed and load-adjusted grip force, three obstacle-handling strategies, and simulator-state versus RGB-based picking.](results/en/benchmark-summary.png)
 
 - **Grip force.** Across the same 20 combinations of mass and friction, the gripper delivered 5 of 20 objects with a fixed force and 20 of 20 when it adjusted the force to the load. [Grip-force trials](results/trials.csv)
 - **Picking in clutter.** With a fixed wrist orientation, the gripper placed the target without disturbing its neighbors in 10 of 20 layouts. Wrist rotation raised this to 15 of 20. In the five layouts where both approaches were blocked, the rotation-only strategy stopped safely every time. Allowing the gripper to move an obstruction brought the total to 20 of 20, including all five blocked layouts. [Clutter trials](results/crowded_trials.csv)
