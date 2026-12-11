@@ -1,0 +1,580 @@
+{
+  "protocol_sha256": "11435f8cfe3d36949e6a01e63a633d8cceeb28b977ae6b50e5e71ac39562ef10",
+  "source_episode_audit_sha256": "5637dee4dde86b058a7ce8240a12dab97c55cb4bd551f001d7d6a17095899af4",
+  "verified_export_sha256": "3a97a95d47a7f6c1e0799860aab20dbe9a67ac929b418757f1bb53d366dbf8ab",
+  "totals": {
+    "cnn01-09000-compact": {
+      "successes": 19,
+      "n": 20,
+      "steps": 2467,
+      "total_episode_seconds": 145.9045
+    },
+    "cnn01-corrected20-05000": {
+      "successes": 19,
+      "n": 20,
+      "steps": 2359,
+      "total_episode_seconds": 137.4269
+    }
+  },
+  "paired": {
+    "same_ids": {
+      "both_succeed": 18,
+      "original_only": 1,
+      "corrected_only": 1,
+      "both_fail": 0
+    },
+    "exact_packed_inputs": {
+      "both_succeed": 18,
+      "original_only": 1,
+      "corrected_only": 1,
+      "both_fail": 0
+    }
+  },
+  "matches": {
+    "same_physics_and_hand": 20,
+    "same_physics_hand_and_packed_rgb": 20,
+    "same_raw_256_and_hand": 19
+  },
+  "cases": [
+    {
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "f9bf548f4a3916d12cda8da91e6ab707912887f234dc594c6917fd88fa14da3e",
+        "initial_native_rgb_and_state_sha256": "9caf9e368fe9232864f2a6e68507a1b81737b3c34aea4a415a684b4954dac8c6",
+        "initial_physics_and_state_sha256": "5bb95452ed06f4f9150e8406a62f2c6ff891ec3b937a1ddefee3adb027d46f58",
+        "official_success": true,
+        "steps": 141,
+        "queries": 18,
+        "wall_seconds": 10.0804,
+        "inference_seconds": 0.2335
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "f9bf548f4a3916d12cda8da91e6ab707912887f234dc594c6917fd88fa14da3e",
+        "initial_native_rgb_and_state_sha256": "9caf9e368fe9232864f2a6e68507a1b81737b3c34aea4a415a684b4954dac8c6",
+        "initial_physics_and_state_sha256": "5bb95452ed06f4f9150e8406a62f2c6ff891ec3b937a1ddefee3adb027d46f58",
+        "official_success": true,
+        "steps": 132,
+        "queries": 17,
+        "wall_seconds": 8.9871,
+        "inference_seconds": 0.2291
+      }
+    },
+    {
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "11dc09107b8b30b61a7936a08d111fde5aa7e6c60f3b1fbed1f6bd567572db27",
+        "initial_native_rgb_and_state_sha256": "818fab76244feb686121ee7318d4dc3578b96b8fa3a7ff5579ef2bc9fea95851",
+        "initial_physics_and_state_sha256": "a4034445cbc29cffb45444e35358e5da3e625788e79f53d68817206dd4655110",
+        "official_success": true,
+        "steps": 115,
+        "queries": 15,
+        "wall_seconds": 8.1733,
+        "inference_seconds": 0.2059
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "11dc09107b8b30b61a7936a08d111fde5aa7e6c60f3b1fbed1f6bd567572db27",
+        "initial_native_rgb_and_state_sha256": "818fab76244feb686121ee7318d4dc3578b96b8fa3a7ff5579ef2bc9fea95851",
+        "initial_physics_and_state_sha256": "a4034445cbc29cffb45444e35358e5da3e625788e79f53d68817206dd4655110",
+        "official_success": true,
+        "steps": 255,
+        "queries": 32,
+        "wall_seconds": 9.5793,
+        "inference_seconds": 0.4339
+      }
+    },
+    {
+      "task": "open_the_top_drawer_and_put_the_bowl_inside",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "59279e20e96833981188f40e4402471e452a8407b81daf2a59aa85bba545be79",
+        "initial_native_rgb_and_state_sha256": "adaf7283fa4d1aaa1e8172775367140077e29ff48ce409044b87c6e3686bc65f",
+        "initial_physics_and_state_sha256": "c4accd59a3a2f971f360d00501f3cb96b479b3552b0995da4fd67093d7f36c59",
+        "official_success": true,
+        "steps": 247,
+        "queries": 31,
+        "wall_seconds": 8.0419,
+        "inference_seconds": 0.426
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "59279e20e96833981188f40e4402471e452a8407b81daf2a59aa85bba545be79",
+        "initial_native_rgb_and_state_sha256": "adaf7283fa4d1aaa1e8172775367140077e29ff48ce409044b87c6e3686bc65f",
+        "initial_physics_and_state_sha256": "c4accd59a3a2f971f360d00501f3cb96b479b3552b0995da4fd67093d7f36c59",
+        "official_success": false,
+        "steps": 300,
+        "queries": 38,
+        "wall_seconds": 12.097,
+        "inference_seconds": 0.5224
+      }
+    },
+    {
+      "task": "open_the_top_drawer_and_put_the_bowl_inside",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "cbce5be0474e9a857bb95e6f3232cb53b957350641690c56df90d2740bf4d2ef",
+        "initial_native_rgb_and_state_sha256": "e62074d81ebdf7321ecf244497d863f9534f985a99253dc86536da873620eca6",
+        "initial_physics_and_state_sha256": "1548ad3e1b9a3297327c9feab8294e2054a763cb8c4f7c1c257d40d7d8a28b13",
+        "official_success": true,
+        "steps": 172,
+        "queries": 22,
+        "wall_seconds": 8.2851,
+        "inference_seconds": 0.2864
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "cbce5be0474e9a857bb95e6f3232cb53b957350641690c56df90d2740bf4d2ef",
+        "initial_native_rgb_and_state_sha256": "e62074d81ebdf7321ecf244497d863f9534f985a99253dc86536da873620eca6",
+        "initial_physics_and_state_sha256": "1548ad3e1b9a3297327c9feab8294e2054a763cb8c4f7c1c257d40d7d8a28b13",
+        "official_success": true,
+        "steps": 168,
+        "queries": 21,
+        "wall_seconds": 6.3087,
+        "inference_seconds": 0.2595
+      }
+    },
+    {
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "b9370ab494551104a03edc0f097eb15e771e22f9154ada5f296ba04560cf4ff5",
+        "initial_native_rgb_and_state_sha256": "990c98ab0b22017ac1ccd087ed933c61a56271924a2a50ffe4fc8bfab77c4cc9",
+        "initial_physics_and_state_sha256": "2ef7cf72746350a7cb400924b7143121a541fcde069650df2bd593671b8567f0",
+        "official_success": true,
+        "steps": 135,
+        "queries": 17,
+        "wall_seconds": 6.4779,
+        "inference_seconds": 0.2197
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "b9370ab494551104a03edc0f097eb15e771e22f9154ada5f296ba04560cf4ff5",
+        "initial_native_rgb_and_state_sha256": "990c98ab0b22017ac1ccd087ed933c61a56271924a2a50ffe4fc8bfab77c4cc9",
+        "initial_physics_and_state_sha256": "2ef7cf72746350a7cb400924b7143121a541fcde069650df2bd593671b8567f0",
+        "official_success": true,
+        "steps": 122,
+        "queries": 16,
+        "wall_seconds": 5.7309,
+        "inference_seconds": 0.2247
+      }
+    },
+    {
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "024ec59ce51fb84b5a0305b60e7bc8d4dd4f2c3be6921f99399817ab0cb27842",
+        "initial_native_rgb_and_state_sha256": "25d6b00281ff4e3931a1346373cfc9308a7a911bc3392cdb9993952d655de3ef",
+        "initial_physics_and_state_sha256": "16bba75794ba94ad2a30ad474c7d65fe8266cfb802a3904a30d1b33efd5eb478",
+        "official_success": true,
+        "steps": 142,
+        "queries": 18,
+        "wall_seconds": 8.6846,
+        "inference_seconds": 0.2532
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "024ec59ce51fb84b5a0305b60e7bc8d4dd4f2c3be6921f99399817ab0cb27842",
+        "initial_native_rgb_and_state_sha256": "25d6b00281ff4e3931a1346373cfc9308a7a911bc3392cdb9993952d655de3ef",
+        "initial_physics_and_state_sha256": "16bba75794ba94ad2a30ad474c7d65fe8266cfb802a3904a30d1b33efd5eb478",
+        "official_success": true,
+        "steps": 135,
+        "queries": 17,
+        "wall_seconds": 7.8633,
+        "inference_seconds": 0.2332
+      }
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "132789921a4fe9e20ca8e52b67e68b0875abdfc0af862a5f83c9ad67bc5350bb",
+        "initial_native_rgb_and_state_sha256": "04caefbb1302c92c4f0da847c4cd51538f20fcde1ab371be95dc5ef3e98633e0",
+        "initial_physics_and_state_sha256": "475c0624bdcfe54cfa498acd2ad3ee3d795a33966a19b287b9da35571b7a1910",
+        "official_success": true,
+        "steps": 76,
+        "queries": 10,
+        "wall_seconds": 4.9024,
+        "inference_seconds": 0.1536
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "132789921a4fe9e20ca8e52b67e68b0875abdfc0af862a5f83c9ad67bc5350bb",
+        "initial_native_rgb_and_state_sha256": "04caefbb1302c92c4f0da847c4cd51538f20fcde1ab371be95dc5ef3e98633e0",
+        "initial_physics_and_state_sha256": "475c0624bdcfe54cfa498acd2ad3ee3d795a33966a19b287b9da35571b7a1910",
+        "official_success": true,
+        "steps": 76,
+        "queries": 10,
+        "wall_seconds": 5.508,
+        "inference_seconds": 0.158
+      }
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "7e9d7dad7f033f02d293827f40a8cfb9403469e0dd1d5618f672b4da885b8e20",
+        "initial_native_rgb_and_state_sha256": "294372b72b74355fdad81570c01bf196d62fb42535a21ed80fb6380646b7a338",
+        "initial_physics_and_state_sha256": "cb020e91f660c3d8400aa4db2fb511589114ec949b1b915962d0f5521036111f",
+        "official_success": true,
+        "steps": 74,
+        "queries": 10,
+        "wall_seconds": 7.0159,
+        "inference_seconds": 0.1234
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "7e9d7dad7f033f02d293827f40a8cfb9403469e0dd1d5618f672b4da885b8e20",
+        "initial_native_rgb_and_state_sha256": "294372b72b74355fdad81570c01bf196d62fb42535a21ed80fb6380646b7a338",
+        "initial_physics_and_state_sha256": "cb020e91f660c3d8400aa4db2fb511589114ec949b1b915962d0f5521036111f",
+        "official_success": true,
+        "steps": 84,
+        "queries": 11,
+        "wall_seconds": 7.1015,
+        "inference_seconds": 0.1515
+      }
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "84a59a1d53357fcea4567855a86c1037ee9e9a13c1138d50074e477bfe66b9b1",
+        "initial_native_rgb_and_state_sha256": "49cdcb2e1e5a706fe18d821a7122230c950f0fa27928e60c977a629c66ce5f2b",
+        "initial_physics_and_state_sha256": "95ee8d7cc4154c80c39bb97ba7dce0238e4cd4a194793f8b6d854b65dc13a0ea",
+        "official_success": true,
+        "steps": 85,
+        "queries": 11,
+        "wall_seconds": 6.3141,
+        "inference_seconds": 0.1518
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "84a59a1d53357fcea4567855a86c1037ee9e9a13c1138d50074e477bfe66b9b1",
+        "initial_native_rgb_and_state_sha256": "49cdcb2e1e5a706fe18d821a7122230c950f0fa27928e60c977a629c66ce5f2b",
+        "initial_physics_and_state_sha256": "95ee8d7cc4154c80c39bb97ba7dce0238e4cd4a194793f8b6d854b65dc13a0ea",
+        "official_success": true,
+        "steps": 87,
+        "queries": 11,
+        "wall_seconds": 5.3168,
+        "inference_seconds": 0.1564
+      }
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "74fe810bd57d563b254ceac771349cb6945e3c54c170e5b387c325e83525ee73",
+        "initial_native_rgb_and_state_sha256": "62ccc3049e6db8af562a9c23c77c63f8d819311e102bd3128fb104706228a590",
+        "initial_physics_and_state_sha256": "4d7da22ed3205d78d797ffde4183621d698b0dfe70c915795284ea53f607bad2",
+        "official_success": true,
+        "steps": 89,
+        "queries": 12,
+        "wall_seconds": 8.4559,
+        "inference_seconds": 0.1795
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "74fe810bd57d563b254ceac771349cb6945e3c54c170e5b387c325e83525ee73",
+        "initial_native_rgb_and_state_sha256": "62ccc3049e6db8af562a9c23c77c63f8d819311e102bd3128fb104706228a590",
+        "initial_physics_and_state_sha256": "4d7da22ed3205d78d797ffde4183621d698b0dfe70c915795284ea53f607bad2",
+        "official_success": true,
+        "steps": 89,
+        "queries": 12,
+        "wall_seconds": 5.0292,
+        "inference_seconds": 0.1861
+      }
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "ae962d0bc5b747f723ea19d8b0744fe9ee43bf13daeac881d5ae4909222306df",
+        "initial_native_rgb_and_state_sha256": "6b3b6b7533fab2a1cf744518cc8663c380f97fd73cdacd8c55bd1eb16715ae89",
+        "initial_physics_and_state_sha256": "1706e6e87a712d273a5015d048ac22d53cfb6a0039fb0c42de9d365b28ad6651",
+        "official_success": true,
+        "steps": 80,
+        "queries": 10,
+        "wall_seconds": 7.373,
+        "inference_seconds": 0.1362
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "ae962d0bc5b747f723ea19d8b0744fe9ee43bf13daeac881d5ae4909222306df",
+        "initial_native_rgb_and_state_sha256": "6b3b6b7533fab2a1cf744518cc8663c380f97fd73cdacd8c55bd1eb16715ae89",
+        "initial_physics_and_state_sha256": "1706e6e87a712d273a5015d048ac22d53cfb6a0039fb0c42de9d365b28ad6651",
+        "official_success": true,
+        "steps": 85,
+        "queries": 11,
+        "wall_seconds": 6.275,
+        "inference_seconds": 0.1413
+      }
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "8c5d8e4028cdf987bf360be46041955a03667adbbf64b0d8fda399665535c271",
+        "initial_native_rgb_and_state_sha256": "bf66a49f9f116d16fb6f89d2c5093bd7336aa49c4b2d2bf27f4e7e91dd37c723",
+        "initial_physics_and_state_sha256": "921b617f3f268c4379d691630654c1c05f5aa038802399f5a2a64209e89f06f8",
+        "official_success": true,
+        "steps": 77,
+        "queries": 10,
+        "wall_seconds": 5.83,
+        "inference_seconds": 0.1575
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "8c5d8e4028cdf987bf360be46041955a03667adbbf64b0d8fda399665535c271",
+        "initial_native_rgb_and_state_sha256": "bf66a49f9f116d16fb6f89d2c5093bd7336aa49c4b2d2bf27f4e7e91dd37c723",
+        "initial_physics_and_state_sha256": "921b617f3f268c4379d691630654c1c05f5aa038802399f5a2a64209e89f06f8",
+        "official_success": true,
+        "steps": 83,
+        "queries": 11,
+        "wall_seconds": 5.0229,
+        "inference_seconds": 0.1454
+      }
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "d0ca65956dfccc6ab98bf1a8fbc0088b694ca4d3dec72fa5bec5b7a531da9575",
+        "initial_native_rgb_and_state_sha256": "6c71d77f8420e95840b7be7e9c6b55d8a21f6194c95d5b09854a1d551402a099",
+        "initial_physics_and_state_sha256": "0c3ccd733fa3893201700a697a2d945a0a36bb4e9484e2e6d552446f02c98d78",
+        "official_success": false,
+        "steps": 300,
+        "queries": 38,
+        "wall_seconds": 11.1777,
+        "inference_seconds": 0.5425
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "d0ca65956dfccc6ab98bf1a8fbc0088b694ca4d3dec72fa5bec5b7a531da9575",
+        "initial_native_rgb_and_state_sha256": "6c71d77f8420e95840b7be7e9c6b55d8a21f6194c95d5b09854a1d551402a099",
+        "initial_physics_and_state_sha256": "0c3ccd733fa3893201700a697a2d945a0a36bb4e9484e2e6d552446f02c98d78",
+        "official_success": true,
+        "steps": 87,
+        "queries": 11,
+        "wall_seconds": 8.8831,
+        "inference_seconds": 0.162
+      }
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "47946f91db24f5c1d3f5dbabe2d8e1c397ebc412cb1306c15749cc4fbab7169b",
+        "initial_native_rgb_and_state_sha256": "913dc890727c6d8de3128012c3fc091154b1159e9e9635e3b34c8eda43c16b51",
+        "initial_physics_and_state_sha256": "7daf77f531bf115186f996645ac881ad39f88660dff0da68e14095ff12d88cc3",
+        "official_success": true,
+        "steps": 98,
+        "queries": 13,
+        "wall_seconds": 5.7616,
+        "inference_seconds": 0.1669
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "47946f91db24f5c1d3f5dbabe2d8e1c397ebc412cb1306c15749cc4fbab7169b",
+        "initial_native_rgb_and_state_sha256": "913dc890727c6d8de3128012c3fc091154b1159e9e9635e3b34c8eda43c16b51",
+        "initial_physics_and_state_sha256": "7daf77f531bf115186f996645ac881ad39f88660dff0da68e14095ff12d88cc3",
+        "official_success": true,
+        "steps": 93,
+        "queries": 12,
+        "wall_seconds": 8.3517,
+        "inference_seconds": 0.1599
+      }
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "d6b2ea6acf7e96ccb96eff4de03a798f6828888c024a740bf40f41d109a99a3a",
+        "initial_native_rgb_and_state_sha256": "827db2ca03eb0ee1f3f5d3abc45480989f6e4d38865c35cb73bac587f2678ab5",
+        "initial_physics_and_state_sha256": "4f567f25ffbacc6064ff8283fe326e25451a8fa0f7da58595d9bd16d8020f136",
+        "official_success": true,
+        "steps": 134,
+        "queries": 17,
+        "wall_seconds": 7.9482,
+        "inference_seconds": 0.2617
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "d6b2ea6acf7e96ccb96eff4de03a798f6828888c024a740bf40f41d109a99a3a",
+        "initial_native_rgb_and_state_sha256": "827db2ca03eb0ee1f3f5d3abc45480989f6e4d38865c35cb73bac587f2678ab5",
+        "initial_physics_and_state_sha256": "4f567f25ffbacc6064ff8283fe326e25451a8fa0f7da58595d9bd16d8020f136",
+        "official_success": true,
+        "steps": 132,
+        "queries": 17,
+        "wall_seconds": 6.8991,
+        "inference_seconds": 0.2025
+      }
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "721d1cb8356677c7c0681afe642a94474245a33acfcb5c6d292b4f4696cd8c3c",
+        "initial_native_rgb_and_state_sha256": "1ac7654d1c60c6fc0b5f9bf870d403bd88cd78ed4117f94322d0872c90445a57",
+        "initial_physics_and_state_sha256": "a53e75808165cd0ab08f7a8b43bfae3d75f47c4f89d63c91d44b23876a4f5bd5",
+        "official_success": true,
+        "steps": 178,
+        "queries": 23,
+        "wall_seconds": 6.6895,
+        "inference_seconds": 0.3184
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "721d1cb8356677c7c0681afe642a94474245a33acfcb5c6d292b4f4696cd8c3c",
+        "initial_native_rgb_and_state_sha256": "1ac7654d1c60c6fc0b5f9bf870d403bd88cd78ed4117f94322d0872c90445a57",
+        "initial_physics_and_state_sha256": "a53e75808165cd0ab08f7a8b43bfae3d75f47c4f89d63c91d44b23876a4f5bd5",
+        "official_success": true,
+        "steps": 122,
+        "queries": 16,
+        "wall_seconds": 5.9138,
+        "inference_seconds": 0.2202
+      }
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": false,
+      "cnn01-09000-compact": {
+        "initial_sha256": "eb87f3abf5968ecfa5b20026439f2d326b6ace94dd55d4ed58ace359a5ed12b7",
+        "initial_native_rgb_and_state_sha256": "0fb31043cae44dece748149500fe74c3559d4048a89a6641cae60af30daae132",
+        "initial_physics_and_state_sha256": "ab74e2ba42df9a9d11c88ba4f1622e0690d36cc711cc1d92af8354796c3128c1",
+        "official_success": true,
+        "steps": 91,
+        "queries": 12,
+        "wall_seconds": 6.4809,
+        "inference_seconds": 0.1614
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "eb87f3abf5968ecfa5b20026439f2d326b6ace94dd55d4ed58ace359a5ed12b7",
+        "initial_native_rgb_and_state_sha256": "7e9cd577b4411271835f4cae07b6970c235df2329a5b31f89e2118dc62e615ee",
+        "initial_physics_and_state_sha256": "ab74e2ba42df9a9d11c88ba4f1622e0690d36cc711cc1d92af8354796c3128c1",
+        "official_success": true,
+        "steps": 79,
+        "queries": 10,
+        "wall_seconds": 5.6494,
+        "inference_seconds": 0.1275
+      }
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "eff60fc7dce10f03272cef06967a15df9579dcdb4a537f14d1d2e2ccea8c20a7",
+        "initial_native_rgb_and_state_sha256": "3fdafdb652af333c8c46c301113e7a7770b468c08d11751b31659ab3581a7649",
+        "initial_physics_and_state_sha256": "8d5132745cb642da18a0c6036b3f220f49238e7f1afcd25c0eb6e081b09cde70",
+        "official_success": true,
+        "steps": 86,
+        "queries": 11,
+        "wall_seconds": 5.2712,
+        "inference_seconds": 0.1369
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "eff60fc7dce10f03272cef06967a15df9579dcdb4a537f14d1d2e2ccea8c20a7",
+        "initial_native_rgb_and_state_sha256": "3fdafdb652af333c8c46c301113e7a7770b468c08d11751b31659ab3581a7649",
+        "initial_physics_and_state_sha256": "8d5132745cb642da18a0c6036b3f220f49238e7f1afcd25c0eb6e081b09cde70",
+        "official_success": true,
+        "steps": 88,
+        "queries": 11,
+        "wall_seconds": 6.2991,
+        "inference_seconds": 0.1444
+      }
+    },
+    {
+      "task": "turn_on_the_stove",
+      "trial": 0,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "ec28952b1b40f31d3b41a309e2a0f58d903c926de9852a219580ae0508928d44",
+        "initial_native_rgb_and_state_sha256": "ab7b64fbce327c8a99549b91dd2eb8282beaa894e164c703511b1d6e3804516f",
+        "initial_physics_and_state_sha256": "37636da8ffb26e454cbf7512e5b3ee7336aca620180ccbe7cab316ac68edf624",
+        "official_success": true,
+        "steps": 73,
+        "queries": 10,
+        "wall_seconds": 6.7199,
+        "inference_seconds": 0.1245
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "ec28952b1b40f31d3b41a309e2a0f58d903c926de9852a219580ae0508928d44",
+        "initial_native_rgb_and_state_sha256": "ab7b64fbce327c8a99549b91dd2eb8282beaa894e164c703511b1d6e3804516f",
+        "initial_physics_and_state_sha256": "37636da8ffb26e454cbf7512e5b3ee7336aca620180ccbe7cab316ac68edf624",
+        "official_success": true,
+        "steps": 72,
+        "queries": 9,
+        "wall_seconds": 4.9639,
+        "inference_seconds": 0.1382
+      }
+    },
+    {
+      "task": "turn_on_the_stove",
+      "trial": 1,
+      "same_physics_and_hand": true,
+      "same_physics_hand_and_packed_rgb": true,
+      "same_raw_256_and_hand": true,
+      "cnn01-09000-compact": {
+        "initial_sha256": "02ab587c1c96c9fd7bee21959067f7a857478043dc34b84870f99b23a7116523",
+        "initial_native_rgb_and_state_sha256": "e260aeb8524df1fae0891b4887c86d33d334c48ce1b0f2124e093a3c45b22163",
+        "initial_physics_and_state_sha256": "5a98966cccfd921205a0c9c45aacabb6590ed48e228c024f5d62e0e1e5be4bb6",
+        "official_success": true,
+        "steps": 74,
+        "queries": 10,
+        "wall_seconds": 6.221,
+        "inference_seconds": 0.1622
+      },
+      "cnn01-corrected20-05000": {
+        "initial_sha256": "02ab587c1c96c9fd7bee21959067f7a857478043dc34b84870f99b23a7116523",
+        "initial_native_rgb_and_state_sha256": "e260aeb8524df1fae0891b4887c86d33d334c48ce1b0f2124e093a3c45b22163",
+        "initial_physics_and_state_sha256": "5a98966cccfd921205a0c9c45aacabb6590ed48e228c024f5d62e0e1e5be4bb6",
+        "official_success": true,
+        "steps": 70,
+        "queries": 9,
+        "wall_seconds": 5.6471,
+        "inference_seconds": 0.119
+      }
+    }
+  ]
+}

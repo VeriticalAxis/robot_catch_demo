@@ -1,0 +1,8 @@
+{
+  "step": 16000,
+  "sha256": "a5fe8a23727481e3dd55588b1e92ed5dd2959980b7158d4153bebce1e48be42d",
+  "held_pose_xyz_rmse_m": 0.01833418496543247,
+  "held_grip_accuracy": 0.9553385674953461,
+  "seconds": 836.9545870999573,
+  "peak_mib": 468.0
+}

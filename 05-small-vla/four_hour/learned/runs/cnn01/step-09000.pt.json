@@ -1,0 +1,9 @@
+{
+  "step": 9000,
+  "held_loss": 0.31513809561729433,
+  "held_position_rmse": 0.19092653113869854,
+  "held_grip_accuracy": 0.9593750238418579,
+  "seconds": 289.7779684999841,
+  "checkpoint_sha256": "0c2880a2e5951a0a063ebb34ccf776b2818201fb415a041fe988028e379f2377",
+  "peak_reserved_mib": 306.0
+}

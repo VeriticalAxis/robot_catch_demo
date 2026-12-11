@@ -1,0 +1,20 @@
+{
+  "args": {
+    "name": "poseflow01",
+    "steps": 16000,
+    "batch": 48,
+    "save": [
+      1500,
+      5000,
+      10000
+    ],
+    "lr": 0.00055,
+    "seed": 629
+  },
+  "total_parameters": 5489296,
+  "source": "same 400 whole LIBERO demonstrations only",
+  "initial_vision_and_language": "local cnn01, 9000 training updates",
+  "external_pretrained_parameters": 0,
+  "action_target": "original OSC pose goal relative to the hand at image time, .05m and .5rad per OSC unit",
+  "validation": "48 fixed held examples per task, sampled only from 4 held demonstrations per task"
+}

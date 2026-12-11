@@ -1,0 +1,6 @@
+.venv/
+assets/
+local_config/
+dataset.npz
+.cache/
+*.npy

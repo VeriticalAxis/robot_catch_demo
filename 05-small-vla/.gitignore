@@ -1,0 +1,15 @@
+.venv/
+base/
+base-*/
+.venv-*/
+.prefix-cache/
+.native-vla-gpu.lock
+.simpler-vulkan.lock
+grounding/data/
+latch_followup/mirror-data/
+codec/.vision/
+smolvla_flow/.vision/
+smolvla_flow/.wheels/
+bridge_track/simpler/adaptation/episodes/
+bridge_track/simpler/adaptation/windows/
+data.npz

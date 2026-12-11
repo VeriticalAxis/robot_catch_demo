@@ -1,0 +1,18 @@
+{
+  "task": "open_the_top_drawer_and_put_the_bowl_inside",
+  "trial": 0,
+  "archived_success": true,
+  "archived_steps": 248,
+  "replay_first_goal_step": 248,
+  "input_start_exact": true,
+  "final_physics_exact": true,
+  "final_rgb_state_exact": true,
+  "trace_sha256": "5e6ec8ab6c03ae82a1cb953f66c0fbe7c33c783fbe5c723e20d347b87d99ccd2",
+  "frames_by_executed_step": {
+    "start": 0,
+    "early": 74,
+    "middle": 161,
+    "end": 248
+  },
+  "official_goal_matches": true
+}

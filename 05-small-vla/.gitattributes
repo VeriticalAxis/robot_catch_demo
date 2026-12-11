@@ -1,0 +1,5 @@
+# Keep the original bytes of manifests and freeze records referenced by SHA-256.
+*.json -text whitespace=cr-at-eol
+*.py text eol=lf
+*.npz binary
+*.pt binary

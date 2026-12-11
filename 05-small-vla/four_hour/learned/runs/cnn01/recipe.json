@@ -1,0 +1,51 @@
+{
+  "args": {
+    "name": "cnn01",
+    "steps": 9000,
+    "batch": 48,
+    "lr": 0.00045,
+    "seed": 147,
+    "save": [
+      500,
+      1500,
+      3500,
+      6000
+    ],
+    "device": "cuda",
+    "augment": true
+  },
+  "parameters": 1778473,
+  "source": "goal40 lists, 40 whole train + 4 held demonstrations per task",
+  "train_samples": [
+    2819,
+    4100,
+    3051,
+    1876,
+    2015,
+    2006,
+    2110,
+    3482,
+    2147,
+    1789
+  ],
+  "held_samples": [
+    266,
+    396,
+    339,
+    176,
+    210,
+    236,
+    205,
+    380,
+    222,
+    163
+  ],
+  "pretrained_weights": false,
+  "real_inputs": [
+    "agentview_rgb",
+    "eye_in_hand_rgb",
+    "ee_states",
+    "gripper_states",
+    "instruction"
+  ]
+}

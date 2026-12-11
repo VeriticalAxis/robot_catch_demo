@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English**
 
+The locally trained PoseFlow policy completed 473 of 500 simulated LIBERO-Goal trials (94.6%) across ten tasks. [Training report, checkpoints and evaluation records](05-small-vla/README.md)
+
 Enter `蓝色方块` (“blue cubes”) to have a two-finger gripper pick matching objects from a moving conveyor. A fixed overhead camera tracks the objects. The gripper follows each target as it lowers and closes, then places it on a four-slot tray. The belt keeps moving throughout the pick, and the simulation swaps in an empty tray when all four slots are full.
 
 ![Conveyor replay. The overhead view circles matching blue cubes in yellow. The side view shows the gripper following, grasping, and placing a cube.](results/en/conveyor-sorting.gif)

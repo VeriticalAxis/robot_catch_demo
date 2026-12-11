@@ -1,0 +1,18 @@
+{
+  "task": "put_the_cream_cheese_in_the_bowl",
+  "trial": 0,
+  "archived_success": false,
+  "archived_steps": 300,
+  "replay_first_goal_step": null,
+  "input_start_exact": true,
+  "final_physics_exact": true,
+  "final_rgb_state_exact": true,
+  "trace_sha256": "8588ad90013d714760b80b5e2946225e3de0e71b56a19ec003aa7df1a983a3fb",
+  "frames_by_executed_step": {
+    "start": 0,
+    "early": 90,
+    "middle": 195,
+    "end": 300
+  },
+  "official_goal_matches": true
+}

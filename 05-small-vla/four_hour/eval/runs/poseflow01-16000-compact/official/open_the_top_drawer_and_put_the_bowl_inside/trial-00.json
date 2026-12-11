@@ -1,0 +1,33 @@
+{
+  "scene_task": "open_the_top_drawer_and_put_the_bowl_inside",
+  "trial": 0,
+  "reset_seed": 81,
+  "instruction": "open the top drawer and put the bowl inside",
+  "official_success": true,
+  "steps": 248,
+  "queries": 248,
+  "warmup_steps_run": 20,
+  "success_during_warmup": false,
+  "official_state_sha256": "cbedd58789f8211e0c0435637d9c71750d5aa2ae3216b354ec03b6630c8caa78",
+  "initial_sha256": "59279e20e96833981188f40e4402471e452a8407b81daf2a59aa85bba545be79",
+  "initial_physics_and_state_sha256": "c4accd59a3a2f971f360d00501f3cb96b479b3552b0995da4fd67093d7f36c59",
+  "initial_native_rgb_and_state_sha256": "adaf7283fa4d1aaa1e8172775367140077e29ff48ce409044b87c6e3686bc65f",
+  "final_physics_sha256": "a12964a46cdc07bfda13460812f62d254a8c84c7b0773dfe53c08497eb799981",
+  "final_rgb_state_sha256": "7bffe0a0805e7880c9a448c8e0d1d1a26f1540b90e3f930f43714aad1da0188d",
+  "input_interface": "packed RGB",
+  "protocol_sha256": "5462f96eb47039dff2b8f587f7f3f36c9dba7d6e550bd5661a69e50d5aa6b572",
+  "trace": "trace-00.npz",
+  "trace_sha256": "5e6ec8ab6c03ae82a1cb953f66c0fbe7c33c783fbe5c723e20d347b87d99ccd2",
+  "pictures": {
+    "start": {
+      "file": "start-00.png",
+      "sha256": "3ea971e0464472831609dbffe47e10e759cc16cf45c3beb50261daaed63a11dc"
+    },
+    "end": {
+      "file": "end-00.png",
+      "sha256": "f094461a3094f59a13a1a326f25d71b2a09aed39fcf1cebca38e509c3b4d1eb3"
+    }
+  },
+  "wall_seconds": 11.783,
+  "inference_seconds": 1.4492
+}

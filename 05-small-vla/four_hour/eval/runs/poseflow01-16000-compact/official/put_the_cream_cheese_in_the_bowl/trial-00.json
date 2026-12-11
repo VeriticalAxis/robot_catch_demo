@@ -1,0 +1,33 @@
+{
+  "scene_task": "put_the_cream_cheese_in_the_bowl",
+  "trial": 0,
+  "reset_seed": 81,
+  "instruction": "put the cream cheese in the bowl",
+  "official_success": false,
+  "steps": 300,
+  "queries": 300,
+  "warmup_steps_run": 20,
+  "success_during_warmup": false,
+  "official_state_sha256": "485e7e27990ed3190e7ef7d9cf4bf2a79fb673410033ced06a99f184b74e9c95",
+  "initial_sha256": "d0ca65956dfccc6ab98bf1a8fbc0088b694ca4d3dec72fa5bec5b7a531da9575",
+  "initial_physics_and_state_sha256": "0c3ccd733fa3893201700a697a2d945a0a36bb4e9484e2e6d552446f02c98d78",
+  "initial_native_rgb_and_state_sha256": "6c71d77f8420e95840b7be7e9c6b55d8a21f6194c95d5b09854a1d551402a099",
+  "final_physics_sha256": "6d47a39e374b332fd2d40d0e2a7956c530bf1b3fb5402ff2eff70de8bb0c6a2e",
+  "final_rgb_state_sha256": "c3850d2c2d6e8f3a6feba97b267d4d780172b81a3b83b5b8365bd92f86ba69fa",
+  "input_interface": "packed RGB",
+  "protocol_sha256": "5462f96eb47039dff2b8f587f7f3f36c9dba7d6e550bd5661a69e50d5aa6b572",
+  "trace": "trace-00.npz",
+  "trace_sha256": "8588ad90013d714760b80b5e2946225e3de0e71b56a19ec003aa7df1a983a3fb",
+  "pictures": {
+    "start": {
+      "file": "start-00.png",
+      "sha256": "412769a8d76d7c927f79b292553b40f651fe95f6800eb100ea0afaa1d742518a"
+    },
+    "end": {
+      "file": "end-00.png",
+      "sha256": "aa23bc329a778ad0e6b1459d4639f274bb79fa26f9ed64a52eea2fd482d004d7"
+    }
+  },
+  "wall_seconds": 15.9782,
+  "inference_seconds": 1.7837
+}

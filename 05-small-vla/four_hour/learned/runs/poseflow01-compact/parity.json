@@ -1,0 +1,196 @@
+{
+  "summary": {
+    "source_model_sha256": "a5fe8a23727481e3dd55588b1e92ed5dd2959980b7158d4153bebce1e48be42d",
+    "arrays_sha256": "1677f879784b4b8859d281e42424736fe0bfbc335b585da52e284cf786b620b4",
+    "held_sequences": 20,
+    "total_commands": 1594,
+    "vision_replans": 399,
+    "maximum_cached_plans": 3,
+    "max_abs_motion_difference": 2.384185791015625e-06,
+    "gripper_disagreements": 0,
+    "median_vision_replan_cpu_seconds": 0.027515699970535934,
+    "median_sensor_only_cpu_seconds": 0.00041390000842511654
+  },
+  "trials": [
+    {
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 2.384185791015625e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 2.1457672119140625e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "open_the_top_drawer_and_put_the_bowl_inside",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 2.1457672119140625e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "open_the_top_drawer_and_put_the_bowl_inside",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 2.384185791015625e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 1.519918441772461e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 1.5497207641601562e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 8.791685104370117e-07,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 1.5348196029663086e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 1.5497207641601562e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 1.5497207641601562e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 7.748603820800781e-07,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 2.1457672119140625e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 2.384185791015625e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 1.5497207641601562e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 1.773238182067871e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 2.1457672119140625e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "held_demo": "demo_34",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 1.5497207641601562e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "held_demo": "demo_22",
+      "commands": 80,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 2.1457672119140625e-06,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "turn_on_the_stove",
+      "held_demo": "demo_34",
+      "commands": 75,
+      "replans": 19,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 7.748603820800781e-07,
+      "grip_disagreements": 0
+    },
+    {
+      "task": "turn_on_the_stove",
+      "held_demo": "demo_22",
+      "commands": 79,
+      "replans": 20,
+      "max_simultaneous_cached_plans": 3,
+      "max_abs_motion_difference": 8.940696716308594e-07,
+      "grip_disagreements": 0
+    }
+  ]
+}

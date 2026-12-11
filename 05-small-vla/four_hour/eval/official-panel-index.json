@@ -1,0 +1,388 @@
+{
+  "audited_at": "2026-12-03T14:46:38.085+08:00",
+  "window_start": "2026-12-03T12:31:20+08:00",
+  "window_end": "2026-12-03T16:31:20+08:00",
+  "ordered_states_index_sha256": "07a11b0a7f77635a9ebd23836c70b7f9e15b3ff91792ae2f8f771c2c02507ae1",
+  "official": {
+    "minerva-native-v1": {
+      "label": "MINERVA 发布权重",
+      "freeze_sha256": "a71d590456100e4ae8911450c71d8531709866752c6167b557f5cce6c52aa822",
+      "planned": 500,
+      "eligible": {
+        "n": 500,
+        "successes": 486
+      },
+      "confirmation_in_window": {
+        "n": 480,
+        "successes": 466
+      },
+      "all_committed": {
+        "n": 500,
+        "successes": 486
+      },
+      "correct_official_state_by_task_and_id": {
+        "matched": 500,
+        "checked": 500,
+        "reference_sha256": "07a11b0a7f77635a9ebd23836c70b7f9e15b3ff91792ae2f8f771c2c02507ae1"
+      },
+      "matched_full_start_R04": 480,
+      "results_on_exact_previous_R04_starts": {
+        "n": 480,
+        "current_successes": 467,
+        "previous_R04_successes": 153,
+        "current_only": 316,
+        "previous_only": 2
+      },
+      "first_committed": "2026-12-03T12:39:15.027+08:00",
+      "last_committed": "2026-12-03T14:14:34.275+08:00",
+      "last_committed_in_window": "2026-12-03T14:14:34.275+08:00",
+      "in_window_task_results": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "n": 50,
+          "successes": 50
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "n": 50,
+          "successes": 43
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "n": 50,
+          "successes": 50
+        },
+        "put_the_bowl_on_the_plate": {
+          "n": 50,
+          "successes": 48
+        },
+        "put_the_bowl_on_the_stove": {
+          "n": 50,
+          "successes": 50
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 49
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "n": 50,
+          "successes": 46
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "n": 50,
+          "successes": 50
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 50
+        },
+        "turn_on_the_stove": {
+          "n": 50,
+          "successes": 50
+        }
+      },
+      "source_relative_to_eval": "runs/minerva-native-v1/official"
+    },
+    "poseflow01-16000-compact": {
+      "label": "本机从零训练 PoseFlow",
+      "freeze_sha256": "5462f96eb47039dff2b8f587f7f3f36c9dba7d6e550bd5661a69e50d5aa6b572",
+      "planned": 500,
+      "eligible": {
+        "n": 500,
+        "successes": 473
+      },
+      "confirmation_in_window": {
+        "n": 480,
+        "successes": 454
+      },
+      "all_committed": {
+        "n": 500,
+        "successes": 473
+      },
+      "correct_official_state_by_task_and_id": {
+        "matched": 500,
+        "checked": 500,
+        "reference_sha256": "07a11b0a7f77635a9ebd23836c70b7f9e15b3ff91792ae2f8f771c2c02507ae1"
+      },
+      "matched_full_start_R04": 479,
+      "results_on_exact_previous_R04_starts": {
+        "n": 479,
+        "current_successes": 455,
+        "previous_R04_successes": 155,
+        "current_only": 305,
+        "previous_only": 5
+      },
+      "first_committed": "2026-12-03T13:21:38.292+08:00",
+      "last_committed": "2026-12-03T14:18:35.708+08:00",
+      "last_committed_in_window": "2026-12-03T14:18:35.708+08:00",
+      "in_window_task_results": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "n": 50,
+          "successes": 49
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "n": 50,
+          "successes": 42
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "n": 50,
+          "successes": 46
+        },
+        "put_the_bowl_on_the_plate": {
+          "n": 50,
+          "successes": 49
+        },
+        "put_the_bowl_on_the_stove": {
+          "n": 50,
+          "successes": 50
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 49
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "n": 50,
+          "successes": 48
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "n": 50,
+          "successes": 43
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 48
+        },
+        "turn_on_the_stove": {
+          "n": 50,
+          "successes": 49
+        }
+      },
+      "source_relative_to_eval": "runs/poseflow01-16000-compact/official"
+    },
+    "r04-refined-5500": {
+      "label": "本机 R04 动作细化",
+      "freeze_sha256": "e331ea11f717e63ffc9b31578be318ece2568db80f5f21d5277f5af2ca72d3b4",
+      "planned": 500,
+      "eligible": {
+        "n": 500,
+        "successes": 266
+      },
+      "confirmation_in_window": {
+        "n": 480,
+        "successes": 256
+      },
+      "all_committed": {
+        "n": 500,
+        "successes": 266
+      },
+      "correct_official_state_by_task_and_id": {
+        "matched": 500,
+        "checked": 500,
+        "reference_sha256": "07a11b0a7f77635a9ebd23836c70b7f9e15b3ff91792ae2f8f771c2c02507ae1"
+      },
+      "matched_full_start_R04": 482,
+      "results_on_exact_previous_R04_starts": {
+        "n": 482,
+        "current_successes": 256,
+        "previous_R04_successes": 156,
+        "current_only": 144,
+        "previous_only": 44
+      },
+      "first_committed": "2026-12-03T13:34:55.200+08:00",
+      "last_committed": "2026-12-03T14:46:07.745+08:00",
+      "last_committed_in_window": "2026-12-03T14:46:07.745+08:00",
+      "in_window_task_results": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "n": 50,
+          "successes": 10
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "n": 50,
+          "successes": 10
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "n": 50,
+          "successes": 18
+        },
+        "put_the_bowl_on_the_plate": {
+          "n": 50,
+          "successes": 33
+        },
+        "put_the_bowl_on_the_stove": {
+          "n": 50,
+          "successes": 40
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 35
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "n": 50,
+          "successes": 13
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "n": 50,
+          "successes": 22
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 35
+        },
+        "turn_on_the_stove": {
+          "n": 50,
+          "successes": 50
+        }
+      },
+      "source_relative_to_eval": "runs/r04-refined-5500/official"
+    },
+    "released-smolvla-1x10": {
+      "label": "SmolVLA 发布权重，单步流采样、执行 10 步",
+      "freeze_sha256": "e54dfa262e2e038b3e3cc7a083774cd8d64764c40149872f8ef75dba9c6b0a6f",
+      "planned": 500,
+      "eligible": {
+        "n": 500,
+        "successes": 391
+      },
+      "confirmation_in_window": {
+        "n": 480,
+        "successes": 375
+      },
+      "all_committed": {
+        "n": 500,
+        "successes": 391
+      },
+      "correct_official_state_by_task_and_id": {
+        "matched": 500,
+        "checked": 500,
+        "reference_sha256": "07a11b0a7f77635a9ebd23836c70b7f9e15b3ff91792ae2f8f771c2c02507ae1"
+      },
+      "matched_full_start_R04": 477,
+      "results_on_exact_previous_R04_starts": {
+        "n": 477,
+        "current_successes": 371,
+        "previous_R04_successes": 155,
+        "current_only": 220,
+        "previous_only": 4
+      },
+      "first_committed": "2026-12-03T13:09:07.376+08:00",
+      "last_committed": "2026-12-03T14:37:24.928+08:00",
+      "last_committed_in_window": "2026-12-03T14:37:24.928+08:00",
+      "in_window_task_results": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "n": 50,
+          "successes": 6
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "n": 50,
+          "successes": 43
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "n": 50,
+          "successes": 50
+        },
+        "put_the_bowl_on_the_plate": {
+          "n": 50,
+          "successes": 48
+        },
+        "put_the_bowl_on_the_stove": {
+          "n": 50,
+          "successes": 48
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 39
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "n": 50,
+          "successes": 41
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "n": 50,
+          "successes": 17
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 49
+        },
+        "turn_on_the_stove": {
+          "n": 50,
+          "successes": 50
+        }
+      },
+      "source_relative_to_eval": "runs/released-smolvla-1x10/official"
+    },
+    "transport01": {
+      "label": "本机示范检索与手部反馈",
+      "freeze_sha256": "66d489f9329a7466c4f683984872a87826c8f7bb7a92b76900e05c4e82d73155",
+      "planned": 500,
+      "eligible": {
+        "n": 500,
+        "successes": 472
+      },
+      "confirmation_in_window": {
+        "n": 480,
+        "successes": 453
+      },
+      "all_committed": {
+        "n": 500,
+        "successes": 472
+      },
+      "correct_official_state_by_task_and_id": {
+        "matched": 500,
+        "checked": 500,
+        "reference_sha256": "07a11b0a7f77635a9ebd23836c70b7f9e15b3ff91792ae2f8f771c2c02507ae1"
+      },
+      "matched_full_start_R04": 482,
+      "results_on_exact_previous_R04_starts": {
+        "n": 482,
+        "current_successes": 455,
+        "previous_R04_successes": 155,
+        "current_only": 306,
+        "previous_only": 6
+      },
+      "first_committed": "2026-12-03T12:41:58.007+08:00",
+      "last_committed": "2026-12-03T14:00:43.442+08:00",
+      "last_committed_in_window": "2026-12-03T14:00:43.442+08:00",
+      "in_window_task_results": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "n": 50,
+          "successes": 49
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "n": 50,
+          "successes": 42
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "n": 50,
+          "successes": 46
+        },
+        "put_the_bowl_on_the_plate": {
+          "n": 50,
+          "successes": 50
+        },
+        "put_the_bowl_on_the_stove": {
+          "n": 50,
+          "successes": 48
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 47
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "n": 50,
+          "successes": 46
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "n": 50,
+          "successes": 45
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "n": 50,
+          "successes": 49
+        },
+        "turn_on_the_stove": {
+          "n": 50,
+          "successes": 50
+        }
+      },
+      "source_relative_to_eval": "runs/transport01/official"
+    }
+  }
+}

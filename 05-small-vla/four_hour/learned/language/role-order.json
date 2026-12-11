@@ -1,0 +1,158 @@
+{
+  "policy": "poseflow01-16000-compact",
+  "freeze_sha256": "5462f96eb47039dff2b8f587f7f3f36c9dba7d6e550bd5661a69e50d5aa6b572",
+  "original": "put the bowl on the plate",
+  "same_words_reversed_object_and_destination": "put the plate on the bowl",
+  "changed_destination_word": "put the bowl on the stove",
+  "test": "Four archived first observations; compute one motor command per phrase without stepping the simulator.",
+  "cases": [
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "trial": 0,
+      "policy_input_sha256": "bc6507c2799f4dd79e38d44a035e5eda49a944a38fe3559bf8edc7730336f6bc",
+      "role_reversal_max_abs_text_vector_difference": 1.1920928955078125e-07,
+      "role_reversal_max_abs_first_action_difference": 3.725290298461914e-09,
+      "new_goal_max_abs_first_action_difference": 0.09690701961517334,
+      "first_actions": {
+        "put the bowl on the plate": [
+          0.6175890564918518,
+          0.17876318097114563,
+          -0.010857582092285156,
+          -0.020684896036982536,
+          0.029638826847076416,
+          -0.003748886287212372,
+          -1.0
+        ],
+        "put the plate on the bowl": [
+          0.6175890564918518,
+          0.17876318097114563,
+          -0.010857582092285156,
+          -0.020684896036982536,
+          0.029638830572366714,
+          -0.0037488900125026703,
+          -1.0
+        ],
+        "put the bowl on the stove": [
+          0.5206820368766785,
+          0.1789335459470749,
+          -0.006196498870849609,
+          -0.015822861343622208,
+          0.027126196771860123,
+          -0.0021025631576776505,
+          -1.0
+        ]
+      }
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "trial": 1,
+      "policy_input_sha256": "6753be9f1d46749a9afcced6249c3624e3e685e3a550c5fee5a4a20a8b5701f9",
+      "role_reversal_max_abs_text_vector_difference": 1.1920928955078125e-07,
+      "role_reversal_max_abs_first_action_difference": 8.940696716308594e-08,
+      "new_goal_max_abs_first_action_difference": 0.2443450689315796,
+      "first_actions": {
+        "put the bowl on the plate": [
+          0.7300111651420593,
+          0.27936699986457825,
+          0.023298263549804688,
+          -0.021201109513640404,
+          0.03608900308609009,
+          -0.004677098244428635,
+          -1.0
+        ],
+        "put the plate on the bowl": [
+          0.7300111651420593,
+          0.2793670892715454,
+          0.023298263549804688,
+          -0.021201109513640404,
+          0.03608899563550949,
+          -0.004677103832364082,
+          -1.0
+        ],
+        "put the bowl on the stove": [
+          0.48566609621047974,
+          0.285673588514328,
+          0.026397705078125,
+          -0.0058354870416224,
+          0.026313416659832,
+          0.006167016923427582,
+          -1.0
+        ]
+      }
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "trial": 0,
+      "policy_input_sha256": "1c1343621c6708db907987a4021963f5344829df2f8c2c8691e19cc007b833bc",
+      "role_reversal_max_abs_text_vector_difference": 1.1920928955078125e-07,
+      "role_reversal_max_abs_first_action_difference": 2.2351741790771484e-08,
+      "new_goal_max_abs_first_action_difference": 0.018470436334609985,
+      "first_actions": {
+        "put the bowl on the plate": [
+          0.3169861435890198,
+          0.07309753447771072,
+          -0.01453399658203125,
+          -0.013993584550917149,
+          0.001174403354525566,
+          -0.006928127259016037,
+          -1.0
+        ],
+        "put the plate on the bowl": [
+          0.3169861435890198,
+          0.07309751212596893,
+          -0.01453399658203125,
+          -0.013993574306368828,
+          0.0011743977665901184,
+          -0.0069281235337257385,
+          -1.0
+        ],
+        "put the bowl on the stove": [
+          0.3051045536994934,
+          0.09156797081232071,
+          -0.01169443130493164,
+          -0.014261177740991116,
+          0.0014245789498090744,
+          -0.010254792869091034,
+          -1.0
+        ]
+      }
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "trial": 1,
+      "policy_input_sha256": "69971c3a1a4c10bbb968cc200b592602c14c961b1313edd7df371b8601131f93",
+      "role_reversal_max_abs_text_vector_difference": 1.1920928955078125e-07,
+      "role_reversal_max_abs_first_action_difference": 5.960464477539063e-08,
+      "new_goal_max_abs_first_action_difference": 0.09577333927154541,
+      "first_actions": {
+        "put the bowl on the plate": [
+          0.516228973865509,
+          0.2651236057281494,
+          0.0015187263488769531,
+          -0.00804267730563879,
+          -0.0004708729684352875,
+          -0.0015101805329322815,
+          -1.0
+        ],
+        "put the plate on the bowl": [
+          0.516228973865509,
+          0.26512354612350464,
+          0.0015187263488769531,
+          -0.008042668923735619,
+          -0.00047087855637073517,
+          -0.0015101674944162369,
+          -1.0
+        ],
+        "put the bowl on the stove": [
+          0.4204556345939636,
+          0.21331997215747833,
+          0.006887912750244141,
+          -0.017511380836367607,
+          -0.001977981999516487,
+          -0.02001204714179039,
+          -1.0
+        ]
+      }
+    }
+  ]
+}

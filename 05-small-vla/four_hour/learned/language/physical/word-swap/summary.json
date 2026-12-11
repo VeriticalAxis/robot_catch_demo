@@ -1,0 +1,154 @@
+{
+  "source_sha256": "24f390b50ad56b48bdd28023e10ec3d9a0c5d98e13af4a106f223a2decf17f7a",
+  "rows": [
+    {
+      "scene_task": "put_the_bowl_on_the_plate",
+      "trial": 0,
+      "variant": "native-replay",
+      "instruction": "put the bowl on the plate",
+      "exact_start": true,
+      "physical_goals_at_stop": {
+        "put_the_bowl_on_the_plate": true,
+        "put_the_bowl_on_the_stove": false
+      },
+      "elapsed_steps": 73,
+      "requested_goal_reached": true,
+      "scene_goal_reached": true,
+      "first_action_max_difference_from_native": 0.0,
+      "native_record_trace_sha256": "aa803407df34caa3172c0cc8ef6596345848a13513f3a05eb50ae03b71fd090e",
+      "trace_sha256": "a04ba7eb70ef2fa363ab6fe053cafa0c6aefa9f45052e5e772e66739dcf2fdff"
+    },
+    {
+      "scene_task": "put_the_bowl_on_the_plate",
+      "trial": 0,
+      "variant": "swapped",
+      "instruction": "put the bowl on the stove",
+      "exact_start": true,
+      "physical_goals_at_stop": {
+        "put_the_bowl_on_the_plate": false,
+        "put_the_bowl_on_the_stove": true
+      },
+      "elapsed_steps": 82,
+      "requested_goal_reached": true,
+      "scene_goal_reached": false,
+      "first_action_max_difference_from_native": 0.09690701961517334,
+      "native_record_trace_sha256": "aa803407df34caa3172c0cc8ef6596345848a13513f3a05eb50ae03b71fd090e",
+      "trace_sha256": "d6d8c33ef2858678d79c77b5e0be5b89efd5428437279b87fbde98aeef6832db"
+    },
+    {
+      "scene_task": "put_the_bowl_on_the_plate",
+      "trial": 1,
+      "variant": "native-replay",
+      "instruction": "put the bowl on the plate",
+      "exact_start": true,
+      "physical_goals_at_stop": {
+        "put_the_bowl_on_the_plate": true,
+        "put_the_bowl_on_the_stove": false
+      },
+      "elapsed_steps": 77,
+      "requested_goal_reached": true,
+      "scene_goal_reached": true,
+      "first_action_max_difference_from_native": 0.0,
+      "native_record_trace_sha256": "21b64935d9773b61b38de76b906b0940843f663064e551c7eb29e60d223007ba",
+      "trace_sha256": "20d661caaf035c96138ed86a8e3fc22c960378630ffe7b66ae0c7c405fcc4d9b"
+    },
+    {
+      "scene_task": "put_the_bowl_on_the_plate",
+      "trial": 1,
+      "variant": "swapped",
+      "instruction": "put the bowl on the stove",
+      "exact_start": true,
+      "physical_goals_at_stop": {
+        "put_the_bowl_on_the_plate": false,
+        "put_the_bowl_on_the_stove": true
+      },
+      "elapsed_steps": 88,
+      "requested_goal_reached": true,
+      "scene_goal_reached": false,
+      "first_action_max_difference_from_native": 0.2443450689315796,
+      "native_record_trace_sha256": "21b64935d9773b61b38de76b906b0940843f663064e551c7eb29e60d223007ba",
+      "trace_sha256": "3dff32f6423c65da01172e402cd7d9fbf7f22790480948ce82f20a5f11894b25"
+    },
+    {
+      "scene_task": "put_the_bowl_on_the_stove",
+      "trial": 0,
+      "variant": "native-replay",
+      "instruction": "put the bowl on the stove",
+      "exact_start": true,
+      "physical_goals_at_stop": {
+        "put_the_bowl_on_the_plate": false,
+        "put_the_bowl_on_the_stove": true
+      },
+      "elapsed_steps": 84,
+      "requested_goal_reached": true,
+      "scene_goal_reached": true,
+      "first_action_max_difference_from_native": 0.0,
+      "native_record_trace_sha256": "b688d6f97a93483820b90c67c817700f8128ec6fb85b137a6b6b625284cccaa5",
+      "trace_sha256": "07700de7871b230890c36c9acbac75f6fa6dbe3800f60a2dcc84c2caf79d0f73"
+    },
+    {
+      "scene_task": "put_the_bowl_on_the_stove",
+      "trial": 0,
+      "variant": "swapped",
+      "instruction": "put the bowl on the plate",
+      "exact_start": true,
+      "physical_goals_at_stop": {
+        "put_the_bowl_on_the_plate": true,
+        "put_the_bowl_on_the_stove": false
+      },
+      "elapsed_steps": 75,
+      "requested_goal_reached": true,
+      "scene_goal_reached": false,
+      "first_action_max_difference_from_native": 0.018470436334609985,
+      "native_record_trace_sha256": "b688d6f97a93483820b90c67c817700f8128ec6fb85b137a6b6b625284cccaa5",
+      "trace_sha256": "93df1b666c3b6693f3afc0cbba90237405ca9f602e582816baa14f054aafc6aa"
+    },
+    {
+      "scene_task": "put_the_bowl_on_the_stove",
+      "trial": 1,
+      "variant": "native-replay",
+      "instruction": "put the bowl on the stove",
+      "exact_start": true,
+      "physical_goals_at_stop": {
+        "put_the_bowl_on_the_plate": false,
+        "put_the_bowl_on_the_stove": true
+      },
+      "elapsed_steps": 89,
+      "requested_goal_reached": true,
+      "scene_goal_reached": true,
+      "first_action_max_difference_from_native": 0.0,
+      "native_record_trace_sha256": "02e3d42a4e95f2a72aad8f18ced48a409596a24e8ef428939e426766039ffcf1",
+      "trace_sha256": "c9c23888be39dbee639d03d6aa6ad2ff1ee8c677842218678d50c09af2ad5e17"
+    },
+    {
+      "scene_task": "put_the_bowl_on_the_stove",
+      "trial": 1,
+      "variant": "swapped",
+      "instruction": "put the bowl on the plate",
+      "exact_start": true,
+      "physical_goals_at_stop": {
+        "put_the_bowl_on_the_plate": true,
+        "put_the_bowl_on_the_stove": false
+      },
+      "elapsed_steps": 68,
+      "requested_goal_reached": true,
+      "scene_goal_reached": false,
+      "first_action_max_difference_from_native": 0.09577333927154541,
+      "native_record_trace_sha256": "02e3d42a4e95f2a72aad8f18ced48a409596a24e8ef428939e426766039ffcf1",
+      "trace_sha256": "51693b86c0d40922d3be9deacb0d6f45ae3b0c1216256d027b698b94f8826a69"
+    }
+  ],
+  "requested_goals": {
+    "native-replay": 4,
+    "swapped": 4
+  },
+  "scene_goals": {
+    "native-replay": 4,
+    "swapped": 0
+  },
+  "selected_policy": "poseflow01-16000-compact",
+  "selected_freeze_sha256": "5462f96eb47039dff2b8f587f7f3f36c9dba7d6e550bd5661a69e50d5aa6b572",
+  "selection_report_sha256": "23f7deeb9534603b65d6e55ad81331d9f65723a0d0a60f958053d9ce9bef9027",
+  "preregistration_sha256": "4896cf8e8dc79ba54cd175f8910c907f043da43ee694915afc52d95d56ff9818",
+  "adapter_sha256": "b7a7b491ea47a48f06aacb5bf6a953468ad23bc67fc7c3435afed20d61110492"
+}
