@@ -1,8 +1,16 @@
-# MuJoCo 视觉抓取与流水线分拣
+# 机械臂仿真与策略学习
 
 **简体中文** · [English](README.en.md)
 
-最新训练结果见[小型机械臂策略训练与评测](05-small-vla/README.md)。本机训练的 PoseFlow 在 LIBERO-Goal 十项仿真任务中完成 473/500 个回合（94.6%）。
+## 最新实验 · 从示范中学习机械臂操作
+
+给机械臂一句“拉开上层抽屉，把碗放进去”，它如何把指令变成动作？我们用 400 条专家示范从零训练了约 549 万参数的 PoseFlow。它结合英文指令、外部相机、腕部相机和手部传感器，预测接下来 16 步的末端位姿与夹爪开合，每 4 步重新看图，每一步都根据实测手部位置纠偏。
+
+同一套权重在 LIBERO-Goal 十项仿真任务中完成 **473/500 个回合（94.6%）**。其中，拉开上层抽屉并放碗成功 42/50 次。下图回放了一次成功操作，机械臂在第 248 步把碗放进了抽屉。[训练方案与权重](05-small-vla/README.md) · [逐任务结果](05-small-vla/four_hour/eval/runs/poseflow01-16000-compact/official/RESULTS.md) · [成功与失败回放](05-small-vla/four_hour/eval/runs/poseflow01-16000-compact/official/playback/RESULTS.md)
+
+![外部相机和腕部相机记录的抽屉放碗过程，依次为第 0、74、161 和 248 步](05-small-vla/four_hour/eval/runs/poseflow01-16000-compact/official/playback/open_the_top_drawer_and_put_the_bowl_inside/00/recorded-actions.png)
+
+## MuJoCo 视觉抓取与流水线分拣
 
 输入“蓝色方块”，让双指夹爪从持续移动的传送带上挑出符合条件的样品。固定俯视相机负责识别和跟踪，夹爪在下降和闭合时跟随目标，把样品放到四格收料台。皮带在抓取期间持续前进，收满一盘后自动换盘。
 

@@ -1,8 +1,16 @@
-# Vision-Guided Picking and Conveyor Sorting in MuJoCo
+# Robot Manipulation and Policy Learning in Simulation
 
 [简体中文](README.md) · **English**
 
-The locally trained PoseFlow policy completed 473 of 500 simulated LIBERO-Goal trials (94.6%) across ten tasks. [Training report, checkpoints and evaluation records](05-small-vla/README.md)
+## Latest experiment · Learning robot manipulation from demonstrations
+
+Given the instruction “open the top drawer and put the bowl inside,” how does the arm decide what to do next? We trained PoseFlow, a 5.49-million-parameter policy, from scratch on 400 expert demonstrations. It uses the English instruction, external and wrist camera images, and hand sensors to predict 16 steps of end-effector poses and gripper commands. It looks at the scene again every four steps and adjusts each command using the measured hand pose.
+
+One set of weights completed **473 of 500 simulated LIBERO-Goal trials (94.6%)** across ten tasks. The arm opened the top drawer and placed the bowl inside in 42 of 50 trials. The replay below shows a successful trial that reached the goal at step 248. [Training report and weights](05-small-vla/README.md) · [Results by task](05-small-vla/four_hour/eval/runs/poseflow01-16000-compact/official/RESULTS.md) · [Success and failure replays](05-small-vla/four_hour/eval/runs/poseflow01-16000-compact/official/playback/RESULTS.md)
+
+![External and wrist camera views of the drawer-and-bowl task at steps 0, 74, 161 and 248](05-small-vla/four_hour/eval/runs/poseflow01-16000-compact/official/playback/open_the_top_drawer_and_put_the_bowl_inside/00/recorded-actions.png)
+
+## Vision-Guided Picking and Conveyor Sorting in MuJoCo
 
 Enter `蓝色方块` (“blue cubes”) to have a two-finger gripper pick matching objects from a moving conveyor. A fixed overhead camera tracks the objects. The gripper follows each target as it lowers and closes, then places it on a four-slot tray. The belt keeps moving throughout the pick, and the simulation swaps in an empty tray when all four slots are full.
 
